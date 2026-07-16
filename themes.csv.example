@@ -1,0 +1,13 @@
+match,theme
+# Une ligne par règle. Si l'URL d'un post contient "match", il est rangé dans "theme".
+# "match" = un bout du titre tel qu'il apparaît dans l'URL du post (souvent des mots
+# reliés par des tirets). Copie ce fichier en themes.csv et adapte à TES posts.
+discovery,Product
+un-bon-pm,Product
+demander,Product
+tuer-les-agents,Tech & IA
+vibe-coding,Tech & IA
+mcp,Tech & IA
+ma-fille,Perso
+game-gear,Perso
+recrutement,Parcours

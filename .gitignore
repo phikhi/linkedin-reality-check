@@ -1,0 +1,10 @@
+# Tes données LinkedIn — ne JAMAIS committer
+exports/*.xlsx
+*.xlsx
+reality.db
+themes.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
